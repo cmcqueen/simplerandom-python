@@ -3,7 +3,7 @@ Simple Random
 =============
 
 :Author: Craig McQueen
-:Contact: http://craig.mcqueen.id.au/
+:Contact: python@craig.mcqueen.id.au
 :Copyright: 2010 Craig McQueen
 
 
@@ -34,7 +34,7 @@ has two main advantages:
 An equivalent C implementation (of the Python ``simplerandom.iterators``
 module) has been created. See:
 
-    http://github.com/cmcqueen/simplerandom
+    http://github.com/cmcqueen/simplerandom-python
 
 Algorithms
 ``````````

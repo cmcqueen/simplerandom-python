@@ -23,5 +23,5 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/cmcqueen/simplerandom"
-"Bug Tracker" = "https://github.com/cmcqueen/simplerandom/issues"
+"Homepage" = "https://github.com/cmcqueen/simplerandom-python"
+"Bug Tracker" = "https://github.com/cmcqueen/simplerandom-python/issues"
